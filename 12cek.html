@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>HTML CSS</title>
+    <style>
+    /* CSS Dasar */
+   *
+   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+  
+   }
+   /* Style */
+  body {
+    background-color: calc(calc);
+    color: cadetblue;
+    line-height: 1.6cm;
+  }
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+
+  }
+  /* Header*/
+  Header {
+    background-color: rgb(107, 178, 222);
+    color: cadetblue;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+  }
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo {
+    font-size: 1,5rem;
+    font-weight: bold;
+  }
+
+  .nav-links {
+    display: flex;
+    list-style: none;
+  }
+  .nav-links li {
+    margin-left: 20px;
+  }
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0,3s;
+  }
+  ,.nav-links a:hover {
+    color: floralwhite;
+  }
+  /* Hero Section */
+  .hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://www.toptal.com/designers/subtlepatterns/uploads/bananas.png") no-repeat center center / cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 60px;
+  }
+
+  .hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  .hero h1 {
+    font-size: 2,5rem;
+    margin-bottom: 20px;
+  }
+.hero p {
+  font-size: 1,2rem;
+  margin-bottom: 30px;
+}
+.btn {display: inline;
+  background-color: cadetblue;
+  color: aliceblue;
+  padding: 10px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+.btn:hover {
+  background-color: lightblue;
+}
+/* Features Section */
+.features {
+  padding: 80px;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.section-title h2 {
+  font-size: 2rem;
+  color: coral;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: 0,3 ;
+}
+.card:hover {
+  transform: translateY(-10px);
+}
+.card-img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+.card-content {
+  padding: 20px;
+}
+.card h3 {
+  margin-bottom: 10px;
+  color: darkseagreen;
+}
+
+/* Contact Form */
+.contact {
+  background-color: cyan;
+  padding: 80px;
+}
+.form-container {
+  max-width: 600px;
+  margin: auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba( 0, 0, 0, 0.1);
+}
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input, 
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+.form-group textarea {
+  min-height: 150px;
+}
+
+/* Footer */
+footer {
+  background-color: darkseagreen;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 50px;
+}
+
+/* Responsive Design */
+@media (max-width:768px) {
+  .nav-links {
+    display: none;
+  }
+  .hero h1 {font-size: 2rem;}
+  .hero p {font-size: 1rem;}
+}
+  </style>
+</head>
+<body>
+    <header>
+        <div class="container"></div>
+        <nav>
+            <div class="logo">Website</div>
+            <ul class="nav-links">
+                <li><a href="Home">Home</a> </li>
+                <li><a href="Features">Features</a></li>
+                <li><a href="Contact">Contact</a></li>
+                </nav>
+            </ul>
+    </header>
+<section id="Home" class="Hero">
+  <div class="hero-content">
+    <h1>Learn about HTML and CSS</h1>
+    <p>Basic HTML and CSS</p>
+    <a href="#features" class="btn">Learn for more</a>
+  </div>
+</section>
+<section id="Features" class="Features"> </section>
+<div class="container"></div>
+<div class="section-title"></div>
+<h2>Main Features</h2>
+<div class="cards">
+  <div class="card"></div>
+  <img src="https://www.toptal.com/designers/subtlepatterns/uploads/just-waves.png" alt="HTML code illustration" class="card-img"></url>
+  <div class="card-content">
+</div>
+<h3>Basic HTML </h3>
+<p>Learn basic HTML and CSS for build a Website</p>
+<div class="card">
+  <img src="https://www.toptal.com/designers/subtlepatterns/uploads/bananas.png" alt="CSS Styling ilustartion" class="card-img">
+ </div>
+<div class="card-content"> </div>
+  <h3>CSS Modern</h3>
+  <p>Learn CSS for Cool Website</p>
+
+<div class="card"></div>
+<img src="https://www.toptal.com/designers/subtlepatterns/uploads/cloudy-day.png" alt="Responsive Mobile dan Desktop Website" class="card-img">
+<div class="card-content"></div>
+<h3>Responsive design</h3>
+<p>Learn how to build cool website</p>
+</section>
+
+<section id="Contact" class="Contact">
+  <div class="container">
+    <div class="section-title"></div>
+    <h2>Contact Us</h2>
+  </div>
+
+  <div class="form-container"></div>
+  <form id="contactForm">
+  </form>
+  <div class="form-group"></div>
+  <label for="name">Name</label>
+  <input type="text" id="name" Name="name" required>
+
+  <div class="form-group"></div>
+  <label for="Email">Email</label>
+  <input type="email" id="email" Name="Email" required>
+
+  <div class="form-group"></div>
+  <label for="Message">Message</label>
+  <textarea type="Message" id="Message" name="Message" required></textarea>
+
+  <button type="Submit" class="btn">Send</button>
+  </form>
+</section>
+
+<footer>
+  <div class="container"></div>
+  <p>© 2025 Learn about HTML and CSS for beginner</p>
+</footer>
+
+<script>
+  // Form Submission Handling
+  document.getElementById("contactForm").addEventListener('submit', function(e)) {
+    e.preventDefault();
+
+  }
+
+  // Get Form Value
+  const name = document.getElementById('name').value;
+  const Email = document.getElementById('Email').value;
+  const Message = document.getElementById('Message').value;
+
+  // Simple Validation
+  if (name && email && Message) {
+    alert(`Thank you, ${name}! Message Sent!`);
+    document.getElementById('contactform').reset();
+  } else {
+    alert('Please Field all');
+  }
+
+  //Smooth Scrolling
+  document.querySelectorAll('a.[href^="#"]').forEach(anchor =>) {
+    anchor.addEventListener('click', function(e)) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({
+        behavior:'smooth'
+      })
+    }
+  }
+</script>
+</body>
+</html>
